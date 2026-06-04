@@ -1,0 +1,26 @@
+# Данные бота (содержат личную информацию)
+rabbit.json
+users.json
+duels.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+
+# Секреты (если вы храните токен в .env)
+.env
